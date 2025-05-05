@@ -1,7 +1,7 @@
 # Chatbot-educacional (CoderBot v2)
 
 <p align="center">
-  <img src="docs/assets/coderbot_colorfull.png" alt="CoderBot Logo" width="200"/>
+  <img src="https://github.com/user-attachments/assets/0377fa43-7d0a-4d01-a715-cb8daf3d2990" alt="CoderBot Logo" width="200"/>
 </p>
 
 <p align="center">
